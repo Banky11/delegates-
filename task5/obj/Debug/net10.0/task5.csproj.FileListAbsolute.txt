@@ -1,0 +1,4 @@
+C:\Users\NEW USER\delegates\task5\obj\Debug\net10.0\task5.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\NEW USER\delegates\task5\obj\Debug\net10.0\task5.AssemblyInfoInputs.cache
+C:\Users\NEW USER\delegates\task5\obj\Debug\net10.0\task5.AssemblyInfo.cs
+C:\Users\NEW USER\delegates\task5\obj\Debug\net10.0\task5.csproj.CoreCompileInputs.cache
