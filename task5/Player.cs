@@ -1,4 +1,11 @@
-﻿class Program
+﻿class Player
+{
+    public Action Movement;
+    public Action Shooting;
+    public Action Jumping;
+}
+
+class Program
 {
     static void Main()
     {
